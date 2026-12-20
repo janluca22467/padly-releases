@@ -1,15 +1,38 @@
-<p align="center"><img src="icon.png" width="112" alt="App-Icon von Padly"></p>
+<div align="center">
 
-<h1 align="center">Padly</h1>
+<img src="docs/icon.png" width="112" alt="App-Symbol von Padly">
 
-<p align="center">Tastenfeld für den Mac, bedient im Browser. Hier liegen die fertigen Versionen.</p>
+# Padly
 
-## Laden
+**Dein Handy als Tastenfeld für den Mac. Im Browser, ohne App aus dem Store.**
 
-[Padly 1.1 herunterladen](https://github.com/janluca22467/padly-releases/raw/main/Padly-1.1.zip), entpacken und `Padly.app` in den Programme-Ordner ziehen. Ab macOS 14.
+[![Version](https://img.shields.io/github/v/release/janluca22467/padly-releases?label=Version&color=C4356F)](https://github.com/janluca22467/padly-releases/releases/latest)
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-35383D)
 
-Die App ist nicht notarisiert. Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+### [Padly 1.1 herunterladen](https://github.com/janluca22467/padly-releases/releases/latest/download/Padly-1.1.zip)
+
+<img src="docs/hero.png" alt="Die Padly-Tasten im Browser, links im Querformat, rechts im Hochformat">
+
+</div>
+
+## Installieren
+
+1. ZIP laden, entpacken und `Padly.app` in den Programme-Ordner ziehen.
+2. Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken. Die App ist nicht notarisiert.
+3. Über das Symbol in der Menüleiste den QR-Code mit dem Handy scannen und den Kopplungscode eingeben.
+
+Mac und Handy müssen im selben Netz sein. Für Kurzbefehle und Medientasten braucht Padly die Bedienungshilfen.
+
+## Am Mac einrichten
+
+<img src="docs/mac.png" width="760" alt="Das Padly-Fenster am Mac mit Seitenliste, Tastenraster und Browser-Anzeige">
+
+Seiten, Raster, Farben und Aktionen stellst du am Mac ein. Der Browser zeigt nur die Tasten.
+
+Mehr Tasten gibt es in der [Plugin-Bibliothek](https://github.com/janluca22467/padly-plugins).
 
 ## Updates
 
-Padly prüft selbst auf neue Versionen und fragt vor dem Aktualisieren. `update.json` ist signiert; die App spielt nur ein, was zu ihrer Signatur passt.
+<img src="docs/updates.png" width="720" alt="Der Abschnitt Updates in Padly mit Version, letzter Prüfung und Knopf zum Prüfen">
+
+Padly prüft selbst auf neue Versionen, fragt vor dem Aktualisieren und sichert die bisherige App. `update.json` ist signiert; eingespielt wird nur, was zur Signatur passt.
