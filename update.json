@@ -1,7 +1,7 @@
 {
-  "file" : "Padly-1.1.zip",
-  "notes" : "Erste veröffentlichte Version: Update-Prüfung für Padly und Plugins",
-  "sha256" : "f3351165ee1dfaa85303063667d4ef76bd472c38e046aec2593ae70ef56c69ee",
-  "signature" : "YvJKV4HR/7CBsHXgZmuCf51wnxLFWjUz/rXs9ImpD5Y5uE1mdqgg+A/5GYXGyzOcASTQMh7pqBJOsoWDpgrUCw==",
-  "version" : "1.1"
+  "file" : "Padly-1.2.zip",
+  "notes" : "Updates und Downloads liegen jetzt direkt im Padly-Repo",
+  "sha256" : "71bef256c34758daf993bfdca7565a0f110b896f5ce8d9ea1fd221ed4805a3be",
+  "signature" : "cQ9B9lAeC2eQkyyYp2U7if7paHkhIvE73lToNiBczETacOJXJ7T3BZNB/S6PQNaZwfG5OFMepBhKJ+Qblcp7BQ==",
+  "version" : "1.2"
 }
