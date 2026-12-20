@@ -9,7 +9,7 @@
 [![Version](https://img.shields.io/github/v/release/janluca22467/padly-releases?label=Version&color=C4356F)](https://github.com/janluca22467/padly-releases/releases/latest)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-35383D)
 
-### [Padly 1.1 herunterladen](https://github.com/janluca22467/padly-releases/releases/latest/download/Padly-1.1.zip)
+**[Padly 1.1 herunterladen](https://github.com/janluca22467/padly-releases/releases/latest/download/Padly-1.1.zip)**
 
 <img src="docs/hero.png" alt="Die Padly-Tasten im Browser, links im Querformat, rechts im Hochformat">
 
